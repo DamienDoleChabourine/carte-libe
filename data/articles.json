@@ -1,5 +1,31 @@
 [
  {
+  "url": "https://www.liberation.fr/societe/police-justice/proces-de-lagression-de-michel-zecler-les-trois-policiers-condamnes-a-de-la-prison-ferme-le-caractere-raciste-retenu-20261120_XYMUA36HLVC7XAAVSGIWMAGYCE/",
+  "id": "677e6d2e8af3",
+  "title": "Procès de l’agression de Michel Zecler : les trois policiers condamnés à de la prison ferme, le caractère raciste retenu",
+  "subtitle": "Aurélien Lapersonne, Philippe Tondeux et Pierre Plantier ont été condamnés à des peines allant d’une à deux années fermes ce vendredi 20 novembre. La cour criminelle départementale de Paris a finalement reconnu la circonstance aggravante du racisme. L’avocat de Michel Zecler a pa",
+  "date": "2026-11-20T21:20:11+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "chapô",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/economie/transports/en-occitanie-les-ter-prennent-leur-revanche-20261120_QZYLZ6MD3VGXBO7ZU2JV3U5H5E/",
+  "id": "5bb14e3d6a57",
+  "title": "En Occitanie, les TER prennent leur revanche",
+  "subtitle": "Alors que les prix du carburant dopent la fréquentation dans les trains régionaux en France, la région voit sa politique ferroviaire ambitieuse porter ses fruits. Notamment grâce à sa tarification maîtrisée.",
+  "date": "2026-11-20T05:00:01+00:00",
+  "place": "Occitanie",
+  "place_cat": "region",
+  "matched_in": "titre",
+  "lat": 43.6487851,
+  "lon": 2.3435684,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/societe/police-justice/detention-dimages-pedopornographiques-le-directeur-de-la-prison-daix-luynes-en-garde-a-vue-20261117_5CAYSCENUBAHNJ3QONLY4CR5A4/",
   "id": "d0e2e8964071",
   "title": "Détention d’images pédopornographiques : le directeur de la prison d’Aix-Luynes mis en examen et écroué",
@@ -88,6 +114,19 @@
   "matched_in": "titre",
   "lat": 45.7578137,
   "lon": 4.8320114,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/education/blocages-des-lycees-lenquete-visant-linfirmiere-scolaire-interpellee-violemment-a-montpellier-a-ete-rouverte-20261104_UJ6OZ4B6HZANLHVSRWW2GM7RZQ/",
+  "id": "9df788f1e7f1",
+  "title": "Blocages des lycées : l’enquête visant l’infirmière scolaire interpellée violemment à Montpellier a été rouverte",
+  "subtitle": "Alors que sa garde à vue avait été levée mardi, sans charge retenue, les enquêteurs ont procédé à de nouvelles auditions suite au visionnage des caméras piéton des gendarmes. La femme les aurait frappés, insultés et mordus.",
+  "date": "2026-11-04T11:38:21+00:00",
+  "place": "Montpellier",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.6112422,
+  "lon": 3.8767337,
   "premium": true
  },
  {
@@ -569,6 +608,19 @@
   "matched_in": "chapô",
   "lat": 48.4049375,
   "lon": 2.7015872,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/checknews/coups-blessures-plaintes-que-sait-on-des-heurts-entre-elus-lfi-et-policiers-dans-la-mairie-de-grenoble-20260930_6QLBDGNHLRGZLFT3VKJNSF6XIA/",
+  "id": "3c8dd63781b6",
+  "title": "Coups, blessures, plaintes : que sait-on des heurts entre élus LFI et policiers dans la mairie de Grenoble ?",
+  "subtitle": "Mardi 29 septembre, le conseil municipal de la ville iséroise a été ajourné après une altercation entre des conseillers insoumis, qui comptent plusieurs blessés, et des policiers municipaux, sur fond de tensions locales autour du soutien à la Palestine.",
+  "date": "2026-09-30T18:52:37+00:00",
+  "place": "Grenoble",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 45.1875602,
+  "lon": 5.7357819,
   "premium": true
  },
  {
