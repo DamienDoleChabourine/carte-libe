@@ -700,31 +700,5 @@
   "lat": 45.7774551,
   "lon": 3.0819427,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/environnement/climat/le-megafeu-en-gironde-est-enfin-declare-eteint-deux-mois-apres-avoir-demarre-a-saumos-20260928_VF7CU6TTLBCEXAOKH7FQVQU5E4/",
-  "id": "9662203bcc17",
-  "title": "Le mégafeu en Gironde est enfin déclaré «éteint», deux mois après avoir démarré à Saumos",
-  "subtitle": "L’incendie, inédit en France par son ampleur, a ravagé près de 40 000 hectares et provoqué des milliers d’évacuations. Du 22 juillet à début août, il a mis les pompiers à rude épreuve, qui ont depuis surveillé les reprises de feu.",
-  "date": "2026-09-28T16:15:18+00:00",
-  "place": "Gironde",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 44.8839021,
-  "lon": -0.6046439,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/crash-dair-algerie-en-2014-swiftair-condamnee-a-une-amende-de-225-000-euros-pour-homicides-involontaires-20260928_NV35RIC4TJCZVCLANTAU5XUJMA/",
-  "id": "7bbaad263df0",
-  "title": "Crash d’Air Algérie en 2014 : Swiftair condamnée à une amende de 225 000 euros pour homicides involontaires",
-  "subtitle": "Le tribunal correctionnel de Paris a estimé ce lundi 28 septembre que des «négligences» dans la formation et l’entraînement de l’équipage ont «contribué de façon certaine à l’accident», qui avait causé la mort de 116 personnes dans le nord du Mali.",
-  "date": "2026-09-28T14:05:44+00:00",
-  "place": "Paris",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 48.8534951,
-  "lon": 2.3483915,
-  "premium": true
  }
 ]
