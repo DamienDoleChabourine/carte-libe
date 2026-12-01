@@ -687,18 +687,5 @@
   "lat": 44.8839021,
   "lon": -0.6046439,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/elections/municipales-lannulation-dune-troisieme-victoire-lfi-pres-de-lyon-preconisee-au-tribunal-administratif-20260929_TIBLSLASCRGJJLXOZNCV7BDR6E/",
-  "id": "270b88f40678",
-  "title": "Municipales : les victoires de LFI à Vénissieux et Vaulx-en-Velin annulées par le tribunal administratif de Lyon",
-  "subtitle": "Le scrutin de Saint-Fons pourrait aussi être annulé, en raison d’irrégularités sur des listes concurrentes.",
-  "date": "2026-09-29T17:25:05+00:00",
-  "place": "Vaulx-en-Velin",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7784255,
-  "lon": 4.9206153,
-  "premium": true
  }
 ]
