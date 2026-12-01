@@ -648,44 +648,5 @@
   "lat": 48.4049375,
   "lon": 2.7015872,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/checknews/coups-blessures-plaintes-que-sait-on-des-heurts-entre-elus-lfi-et-policiers-dans-la-mairie-de-grenoble-20260930_6QLBDGNHLRGZLFT3VKJNSF6XIA/",
-  "id": "3c8dd63781b6",
-  "title": "Coups, blessures, plaintes : que sait-on des heurts entre élus LFI et policiers dans la mairie de Grenoble ?",
-  "subtitle": "Mardi 29 septembre, le conseil municipal de la ville iséroise a été ajourné après une altercation entre des conseillers insoumis, qui comptent plusieurs blessés, et des policiers municipaux, sur fond de tensions locales autour du soutien à la Palestine.",
-  "date": "2026-09-30T18:52:37+00:00",
-  "place": "Grenoble",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.1875602,
-  "lon": 5.7357819,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/environnement/climat/episode-mediterraneen-dans-le-gard-et-lherault-cest-la-declinaison-locale-de-la-hausse-mondiale-des-temperatures-20260930_SJGPEKZIIFDYNF27XL64QBDXEY/",
-  "id": "d5eb60fcbc5b",
-  "title": "Episode méditerranéen dans le Gard et l’Hérault : «C’est la déclinaison locale de la hausse mondiale des températures»",
-  "subtitle": "L’hydrologue Yves Tramblay, qui a lui-même les pieds dans l’eau dans son village près de Montpellier, rappelle que l’air chaud et les records de chaleur de la Méditerranée contribuent à la violence des pluies extrêmes qui touchent le Sud-Est ce mercredi 30 septembre.",
-  "date": "2026-09-30T17:37:18+00:00",
-  "place": "Montpellier",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 43.6112422,
-  "lon": 3.8767337,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/culture/apres-les-incendies-de-gironde-artistes-et-habitants-revent-a-dautres-forets-20260930_A2PBVXBZAVHZFHS4QCNRWBCMDI/",
-  "id": "625e10dbc5fd",
-  "title": "Après les incendies de Gironde, artistes et habitants rêvent à d’autres forêts",
-  "subtitle": "A Saint-Médard-en-Jalles, non loin des maisons et paysages dévastés par les feux cet été, la scène nationale du Carré et le festival de la métropole bordelaise FAB articulent art et attachement à l’environnement.",
-  "date": "2026-09-30T09:57:17+00:00",
-  "place": "Gironde",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 44.8839021,
-  "lon": -0.6046439,
-  "premium": true
  }
 ]
