@@ -596,57 +596,5 @@
   "lat": 45.7774551,
   "lon": 3.0819427,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/education/on-sattendait-a-de-la-casse-mais-pas-a-ca-a-nantes-la-stupeur-apres-lincendie-volontaire-du-lycee-nelson-mandela-20261001_DZRQTBAPVZDQ5PO5SXOYCNQF64/",
-  "id": "2492347e9d9b",
-  "title": "«On s’attendait à de la casse, mais pas à ça» : à Nantes, la stupeur après l’incendie volontaire du lycée Nelson-Mandela",
-  "subtitle": "Le hall de l’établissement est parti en flammes ce jeudi 1er octobre, alors qu’un blocus était organisé sur place dans le cadre du mouvement lycéen. La maire, Johanna Rolland, a appelé à l’apaisement.",
-  "date": "2026-10-01T13:22:02+00:00",
-  "place": "Nantes",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 47.2186371,
-  "lon": -1.5541362,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/elections/en-gironde-les-six-premiers-mois-du-rn-a-la-tete-de-saint-savin-divisent-les-habitants-on-enfonce-leurs-idees-dans-la-tete-des-gens-20261001_37DG73SVM5CUVDVU6VYA7RLXEQ/",
-  "id": "1cb7596e182a",
-  "title": "En Gironde, les six premiers mois du RN à la tête de Saint-Savin divisent les habitants : «On enfonce leurs idées dans la tête des gens»",
-  "subtitle": "«Libé» ausculte les premiers pas de nouveaux maires six mois après leurs débuts. Fin de la gratuité de la cantine, hausse des indemnités des élus, retrait des drapeaux européens… Les décisions de la nouvelle équipe municipale d’extrême droite suscitent colère et inquiétude chez c",
-  "date": "2026-10-01T13:11:54+00:00",
-  "place": "Gironde",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 44.8839021,
-  "lon": -0.6046439,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/consommation-de-crack-a-marseille-il-faut-une-reponse-a-la-hauteur-de-la-deuxieme-ville-de-france-20261001_K4ZOHIZTHJFK5H2KCVQREEYTII/",
-  "id": "81e8acb21d09",
-  "title": "Consommation de crack à Marseille : «Il faut une réponse à la hauteur de la deuxième ville de France»",
-  "subtitle": "Depuis plusieurs semaines, les associations de première ligne alertent sur une situation de plus en plus dramatique dans les rues du centre-ville. Elles en appellent à l’Etat pour la mise en place urgente d’un plan global.",
-  "date": "2026-10-01T12:29:20+00:00",
-  "place": "Marseille",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.2963986,
-  "lon": 5.3777888,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/environnement/pollution/canicules-et-incendies-en-ile-de-france-un-ete-marque-par-une-pollution-record-depuis-plus-de-vingt-ans-20261001_JYUXMSBMDZHF7NUAYB7KQDHJAU/",
-  "id": "d6c7412603a7",
-  "title": "Canicules et incendies : en Ile-de-France, un été marqué par une pollution record depuis plus de vingt ans",
-  "subtitle": "Dans une étude publiée ce jeudi 1er octobre, l’association Airparif a enregistré 16 jours d’épisodes de pollution à l’ozone cet été, «du jamais vu depuis 2003», aggravés par l’incendie de la forêt de Fontainebleau.",
-  "date": "2026-10-01T09:25:39+00:00",
-  "place": "Fontainebleau",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 48.4049375,
-  "lon": 2.7015872,
-  "premium": true
  }
 ]
