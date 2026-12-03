@@ -557,44 +557,5 @@
   "lat": 48.8534951,
   "lon": 2.3483915,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/sante/il-ny-a-pas-de-regle-qui-viendrait-a-proscrire-le-port-du-calot-une-infirmiere-de-lap-hp-conteste-sa-suspension-devant-la-justice-20261002_HKXIUQHWRVBLHIHFPRQAHIK5AI/",
-  "id": "e1a2b6e68290",
-  "title": "«Il n’y a pas de règle qui viendrait à proscrire le port du calot» : une infirmière de l’AP-HP conteste sa suspension devant la justice",
-  "subtitle": "De nouveau suspendue en janvier, Majdouline B. était de retour vendredi 2 octobre devant le tribunal administratif de Paris. L’hôpital parisien lui reproche son refus de retirer son couvre-chef, son avocat dénonce une «discrimination».",
-  "date": "2026-10-02T15:34:12+00:00",
-  "place": "Paris",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 48.8534951,
-  "lon": 2.3483915,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/dans-lherault-un-lycee-sous-leau-des-fuites-il-y-en-a-toujours-eu-mais-jamais-comme-ca-20261002_R3FXMJ7TQBHYFIDZFTPRYR7XWU/",
-  "id": "2ec638f00e0e",
-  "title": "Dans l’Hérault, un lycée sous l’eau : «Des fuites, il y en a toujours eu, mais jamais comme ça»",
-  "subtitle": "Après les dégâts causés par un intense épisode cévenol, l’établissement scolaire de Saint-Clément-de-Rivière, près de Montpellier, restera fermé jusqu’à lundi 5 octobre, reposant la question de l’adaptation climatique des bâtiments publics.",
-  "date": "2026-10-02T07:12:19+00:00",
-  "place": "Montpellier",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 43.6112422,
-  "lon": 3.8767337,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/immigration/nous-manquons-de-moyens-pour-accompagner-ces-enfants-du-bout-du-monde-une-enquete-ouverte-apres-la-mort-dabdouramane-14-ans-dans-un-foyer-a-clermont-ferrand-20261001_BZJVRSWTPJC4LIXG763EPKASSY/",
-  "id": "c889a0fa9dd7",
-  "title": "«Nous manquons de moyens pour accompagner ces enfants du bout du monde» : une enquête ouverte après la mort d’Abdouramane, 14 ans, dans un foyer à Clermont-Ferrand",
-  "subtitle": "Mineur non accompagné arrivé de Guinée-Conakry il y a plusieurs mois, il a été retrouvé pendu vendredi 18 septembre dans la chambre qu’il occupait. Il était suivi par l’Aide sociale à l’enfance.",
-  "date": "2026-10-01T16:26:39+00:00",
-  "place": "Clermont-Ferrand",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7774551,
-  "lon": 3.0819427,
-  "premium": true
  }
 ]
