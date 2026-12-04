@@ -544,18 +544,5 @@
   "lat": 47.2186371,
   "lon": -1.5541362,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/sexualite-et-genres/pride-a-paris-la-marche-des-fiertes-va-selancer-sans-les-chaleurs-de-lete-20261003_OEC6UUI77BBTZJLEPXRDLWHTDM/",
-  "id": "74f9acb1baf8",
-  "title": "Pride à Paris : la Marche des fiertés va s’élancer sans les chaleurs de l’été",
-  "subtitle": "Déplacée en raison des températures extrêmes de juin, la mobilisation pour les droits LGBT + doit se tenir dans la capitale ce samedi 3 octobre à partir de 12h30.",
-  "date": "2026-10-03T04:00:00+00:00",
-  "place": "Paris",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 48.8534951,
-  "lon": 2.3483915,
-  "premium": true
  }
 ]
