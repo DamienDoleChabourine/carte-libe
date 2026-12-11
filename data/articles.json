@@ -234,6 +234,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/societe/education/blocage-des-lycees-linfirmiere-interpellee-a-montpellier-relachee-sans-charge-un-elu-denonce-le-derapage-de-trop-20261103_HD2SCBBHWRG7XEQQ5AOUIUG37Q/",
+  "id": "011a4a449081",
+  "title": "Blocage des lycées : l’infirmière interpellée à Montpellier relâchée sans charge, un élu dénonce «le dérapage de trop»",
+  "subtitle": "La femme de 53 ans, dont la violente interpellation lundi lors du blocage d’un lycée à Montpellier avait suscité l’indignation, a vu sa garde à vue levée «sans charge retenue», a indiqué dans la soirée de lundi le parquet.",
+  "date": "2026-11-03T06:36:21+00:00",
+  "place": "Montpellier",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.6112422,
+  "lon": 3.8767337,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/culture/marseille-vise-par-plusieurs-enquetes-le-president-du-mucem-a-repris-ses-fonctions-apres-quatre-mois-de-suspension-20261102_CMALGAFOENEZNDWERKQWUZ2OUI/",
   "id": "82d4c7c699d9",
   "title": "Marseille : retour du président du Mucem après quatre mois de suspension, les salariés du musée se mettent en grêve",
@@ -325,6 +338,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/societe/police-justice/lyon-un-an-de-prison-ferme-pour-lambulancier-qui-avait-tue-deux-adolescents-a-trottinette-en-2022-20261027_GZJFB6ZW55GKNLOMPKR6JBJA7Q/",
+  "id": "19f501d2f336",
+  "title": "Lyon : un an de prison ferme pour l’ambulancier qui avait tué deux adolescents à trottinette en 2022",
+  "subtitle": "Le tribunal correctionnel de Lyon a reconnu ce mardi 27 octobre le conducteur de l’ambulance à coupable d’homicide involontaire. Outre les cinq ans de prison dont un ferme, son permis est annulé et il est interdit à vie d’exercer son métier.",
+  "date": "2026-10-27T16:49:03+00:00",
+  "place": "Lyon",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 45.7578137,
+  "lon": 4.8320114,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/politique/statut-de-la-corse-la-droite-senatoriale-fait-capoter-la-reforme-le-camp-autonomiste-claque-la-porte-20261027_RPLV5KQRINAFXALXYVKMDKGA7Y/",
   "id": "64b3e6e8a1c9",
   "title": "Statut de la Corse : la droite sénatoriale fait capoter la réforme, le camp autonomiste claque la porte",
@@ -400,6 +426,19 @@
   "matched_in": "titre",
   "lat": 48.7620374,
   "lon": 1.8871376,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/a-lyon-on-veut-juste-manifester-pas-se-faire-defoncer-la-gueule-20261024_4FYRQ6WO25CQXHBMGN6GEB5HMY/",
+  "id": "5f5eb048270a",
+  "title": "A Lyon, «on veut juste manifester, pas se faire défoncer la gueule»",
+  "subtitle": "Dans la préfecture du Rhône, la mobilisation a encore pris une tournure chaotique ce samedi 24 octobre, alors que différents cortèges se sont élancés dans le périmètre interdit par les autorités. Les forces de l’ordre ont réprimé avec force gaz lacrymogènes.",
+  "date": "2026-10-24T19:13:50+00:00",
+  "place": "Lyon",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 45.7578137,
+  "lon": 4.8320114,
   "premium": true
  },
  {
@@ -491,6 +530,19 @@
   "matched_in": "titre",
   "lat": 45.7578137,
   "lon": 4.8320114,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/police-justice/jai-juste-ramasse-des-chaussures-par-terre-au-tribunal-de-nice-les-profils-varies-des-pilleurs-du-17-octobre-20261019_EW46CVRI2BCQXBSIMGOZQKBTF4/",
+  "id": "aa772ffdcb02",
+  "title": "«J’ai juste ramassé des chaussures par terre» : au tribunal de Nice, les profils variés des pilleurs du 17 octobre",
+  "subtitle": "Le tribunal correctionnel a enchaîné seize comparutions immédiates, ce lundi, en lien avec les incidents qui se sont déroulés en marge de la manifestation de samedi.",
+  "date": "2026-10-19T18:18:34+00:00",
+  "place": "Nice",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.7009358,
+  "lon": 7.2683912,
   "premium": true
  },
  {
