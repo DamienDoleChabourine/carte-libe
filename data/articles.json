@@ -765,18 +765,5 @@
   "lat": 43.6112422,
   "lon": 3.8767337,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/elections/municipales-une-troisieme-victoire-de-lfi-pres-de-lyon-annulee-par-le-tribunal-administratif-20261012_TCOA72IVDBA3JKBIWKVWYDYTIA/",
-  "id": "75cd1ec9628b",
-  "title": "Municipales : une troisième victoire de LFI près de Lyon annulée par le tribunal administratif",
-  "subtitle": "La justice a pointé, ce lundi 12 octobre, des irrégularités concernant une liste des élections municipales de Saint-Fons (Rhône).",
-  "date": "2026-10-12T15:48:34+00:00",
-  "place": "Lyon",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7578137,
-  "lon": 4.8320114,
-  "premium": true
  }
 ]
