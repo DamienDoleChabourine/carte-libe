@@ -752,18 +752,5 @@
   "lat": 45.7784255,
   "lon": 4.9206153,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/municipales-a-montpellier-le-tribunal-administratif-rejette-le-recours-de-remi-gaillard-20261013_QY5EFQKTUVDWLANGAJ6ZFW5GSM/",
-  "id": "41afcb78a6bf",
-  "title": "Municipales à Montpellier : le tribunal administratif rejette le recours de Rémi Gaillard",
-  "subtitle": "L’humoriste, arrivé cinquième du premier tour, dénonçait un problème d’acheminement de ses professions de foi. La justice a admis un «dysfonctionnement» sans considérer que «la sincérité du scrutin ait pu être remise en cause». Il envisage de faire appel devant le Conseil d’Etat.",
-  "date": "2026-10-13T14:31:35+00:00",
-  "place": "Montpellier",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.6112422,
-  "lon": 3.8767337,
-  "premium": true
  }
 ]
