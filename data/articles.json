@@ -713,18 +713,5 @@
   "lat": 48.9098125,
   "lon": 2.4528635,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/environnement/a412-en-haute-savoie-une-premiere-audience-contre-le-chantier-20261014_MV3G4RL6LBFN5DSO5UCOTQ46SI/",
-  "id": "800c60bacc43",
-  "title": "A412 en Haute-Savoie : la justice autorise la poursuite des travaux",
-  "subtitle": "Les opposants au projet autoroutier avaient rendez-vous mercredi 14 octobre à la cour administrative d’appel de Lyon, saisie pour un référé-suspension, dans l’objectif de mettre à l’arrêt les travaux bien entamés, sans succès.",
-  "date": "2026-10-15T13:47:35+00:00",
-  "place": "Haute-Savoie",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 46.0688976,
-  "lon": 6.3445548,
-  "premium": true
  }
 ]
