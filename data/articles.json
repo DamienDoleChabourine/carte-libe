@@ -726,31 +726,5 @@
   "lat": 46.0688976,
   "lon": 6.3445548,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/a-menton-une-aide-soignante-mise-en-examen-apres-plusieurs-empoisonnements-dans-un-ehpad-et-la-mort-dune-residente-20261014_RCNASUZTCFBDHJOP3GU7L5Z6HM/",
-  "id": "bf88b1869a74",
-  "title": "A Menton, une aide-soignante mise en examen après plusieurs empoisonnements dans un Ehpad et la mort d’une résidente",
-  "subtitle": "Agée de 53 ans, la mise en cause est accusée d’avoir volé des bijoux en administrant des substances dangereuses à des personnes âgées, annonce le parquet de Nice ce mercredi. Elle conteste «toute volonté d’homicide».",
-  "date": "2026-10-14T17:35:15+00:00",
-  "place": "Nice",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 43.7009358,
-  "lon": 7.2683912,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/elections/annulation-de-scrutins-municipaux-pour-le-juge-lenjeu-nest-pas-de-savoir-qui-a-gagne-ou-perdu-mais-de-restituer-la-volonte-des-electeurs-20261014_VSE3LBMYHZFGJIU6KCTLPN4IR4/",
-  "id": "7e97c856869a",
-  "title": "Annulation de scrutins municipaux : «Pour le juge, l’enjeu n’est pas de savoir qui a gagné ou perdu, mais de restituer la volonté des électeurs»",
-  "subtitle": "Saint-Fons, Vaulx-en-Velin, Poissy… Ces dernières semaines, les tribunaux administratifs ont invalidé des élections municipales dans plusieurs communes, sans que les vainqueurs n’aient rien à se reprocher. Explications avec le juriste Romain Rambaud.",
-  "date": "2026-10-14T15:00:41+00:00",
-  "place": "Vaulx-en-Velin",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 45.7784255,
-  "lon": 4.9206153,
-  "premium": true
  }
 ]
