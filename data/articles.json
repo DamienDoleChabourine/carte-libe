@@ -687,18 +687,5 @@
   "lat": 49.3595018,
   "lon": 0.0746638,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/ou-sont-passes-les-u-des-enseignes-de-pau-libe-aux-trousses-de-la-voleuse-20261016_JMY47VLH4RDY7E5ZBTVCWODPNQ/",
-  "id": "440538d5080c",
-  "title": "Où sont passés les U des enseignes de Pau ? «Libé» aux trousses de la voleuse",
-  "subtitle": "Depuis plusieurs années, la voyelle est dérobée sur les magasins du centre-ville. L’énigme obsède la presse et déroute la justice. Aidée par deux redoutables détectives, et non sans quelques péripéties, notre journaliste est parvenue à identifier la chapardeuse.",
-  "date": "2026-10-16T04:20:00+00:00",
-  "place": "Pau",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.2957547,
-  "lon": -0.3685668,
-  "premium": true
  }
 ]
