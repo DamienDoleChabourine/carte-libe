@@ -661,31 +661,5 @@
   "lat": 43.5515198,
   "lon": 7.0134418,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/laurent-nunez-annonce-que-les-forces-de-lordre-pourront-a-nouveau-utiliser-les-grenades-assourdissantes-lors-des-manifestations-20261016_PTIOPSJZL5HAXISNYVVG2VW4RY/",
-  "id": "f6a4b6e48462",
-  "title": "Journée du 17 octobre : pas de consensus sur le parcours parisien, cellule de crise, retour des grenades assourdissantes… les autorités sur un mode méfiant",
-  "subtitle": "À la veille du mouvement qui ambitionne de faire converger la colère face à la hausse des prix et celle des lycées, le ministère de l’Intérieur et la préfecture de Paris posent leurs limites.",
-  "date": "2026-10-16T10:50:13+00:00",
-  "place": "Paris",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 48.8534951,
-  "lon": 2.3483915,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/culture/photographie/a-deauville-une-25e-heure-et-un-concours-photo-pour-pros-et-amateurs-20261016_KTAIBXPOWVHTPJDNUWSDPAX3PY/",
-  "id": "b97d2bd2158e",
-  "title": "A Deauville, une 25e heure et un concours photo pour pros et amateurs",
-  "subtitle": "A la fois photographe et insomniaque ? Dans la nuit du 24 au 25 octobre 2026, la «25e heure» propose à Deauville une carte blanche ouverte à tous, avec une seule règle : ramener, en une seule petite heure, le meilleur cliché.",
-  "date": "2026-10-16T10:40:35+00:00",
-  "place": "Deauville",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 49.3595018,
-  "lon": 0.0746638,
-  "premium": true
  }
 ]
