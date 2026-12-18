@@ -635,18 +635,5 @@
   "lat": 48.8534951,
   "lon": 2.3483915,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/la-faculte-des-lettres-de-rouen-touchee-par-un-incendie-les-enqueteurs-soupconnent-une-origine-criminelle-20261017_PF5MGJYJS5BXDJHNVTIHOXH2IA/",
-  "id": "08ceefa103cb",
-  "title": "La faculté des lettres de Rouen touchée par un incendie, les enquêteurs soupçonnent une «origine criminelle»",
-  "subtitle": "Selon les premières constatations, le feu est parti d’un tas de détritus déposé devant le bâtiment, dans la nuit de vendredi à samedi. Deux étages et 300 mètres carrés de toiture ont été sinistrés.",
-  "date": "2026-10-17T10:54:26+00:00",
-  "place": "Rouen",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 49.4404591,
-  "lon": 1.0939658,
-  "premium": true
  }
 ]
