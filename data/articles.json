@@ -1,5 +1,31 @@
 [
  {
+  "url": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
+  "id": "e7c5d3147f82",
+  "title": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
+  "subtitle": "Au lendemain de l’annonce d’un stage dans les cuisines présidentielles décroché par le collégien, connu pour avoir arrosé la foule du canal Saint-Martin pendant la canicule cet été, la présidence assure ce vendredi 18 décembre que la demande est toujours à l’étude.",
+  "date": "2026-12-19T07:05:52+00:00",
+  "place": "Saint-Martin",
+  "place_cat": "territoire",
+  "matched_in": "chapô",
+  "lat": 18.0814066,
+  "lon": -63.0467131,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/economie/transports/paris-ne-peut-plus-etre-un-parking-a-ciel-ouvert-la-capitale-va-voter-une-hausse-des-tarifs-de-stationnement-pour-les-visiteurs-20261218_W5ZYOA2QEBBDRNGKASPJUZWPYQ/",
+  "id": "56cdf18e5299",
+  "title": "«Paris ne peut plus être un parking à ciel ouvert» : la capitale va voter une hausse des tarifs de stationnement pour les visiteurs",
+  "subtitle": "La ville doit voter ce vendredi 18 décembre une augmentation importante des tarifs de stationnement en surface pour les visiteurs, qui pourront désormais atteindre 225 euros les quatre heures pour un SUV.",
+  "date": "2026-12-18T12:09:17+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/societe/education/scandale-dans-le-periscolaire-a-paris-plus-dune-centaine-de-parents-rassembles-pour-denoncer-la-culture-du-deni-20261218_Z6IYC77PGZCOBGZAUIXKNPVAJA/",
   "id": "f5e4743d8b94",
   "title": "Scandale dans le périscolaire : à Paris, plus d’une centaine de parents rassemblés pour dénoncer la «culture du déni»",
