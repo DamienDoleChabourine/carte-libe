@@ -1,5 +1,109 @@
 [
  {
+  "url": "https://www.liberation.fr/societe/education/scandale-dans-le-periscolaire-a-paris-plus-dune-centaine-de-parents-rassembles-pour-denoncer-la-culture-du-deni-20261218_Z6IYC77PGZCOBGZAUIXKNPVAJA/",
+  "id": "f5e4743d8b94",
+  "title": "Scandale dans le périscolaire : à Paris, plus d’une centaine de parents rassemblés pour dénoncer la «culture du déni»",
+  "subtitle": "Depuis début 2026, 281 animateurs ont été suspendus par la ville, dont 108 pour suspicions de violences sexuelles sur des enfants. Sur le volet pénal, 235 enquêtes sont en cours dans la capitale en milieux scolaire et périscolaire.",
+  "date": "2026-12-18T11:14:22+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/idees-et-debats/tribunes/meeting-de-david-lisnard-a-lyon-un-inacceptable-tri-parmi-les-journalistes-20261217_RICXFQNJHRCZHCUKQBTMKE4O3I/",
+  "id": "4a33c6f73cb5",
+  "title": "Meeting de David Lisnard à Lyon : un inacceptable tri parmi les journalistes",
+  "subtitle": "Près de trente sociétés de journalistes, dont celle de «Libération», dénoncent les difficultés rencontrées par plusieurs médias pour s’accréditer et couvrir le meeting du candidat Nouvelle Energie.",
+  "date": "2026-12-17T16:00:00+00:00",
+  "place": "Lyon",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 45.7578137,
+  "lon": 4.8320114,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/education/a-mayotte-dans-le-premier-lycee-bloque-de-france-une-reprise-laborieuse-et-quelques-avancees-20261216_37YEE4QFGVEFPLMNS5MJ45MGPE/",
+  "id": "37d4ebf0d870",
+  "title": "A Mayotte, dans le premier lycée bloqué de France, une «reprise laborieuse» et quelques avancées",
+  "subtitle": "Entre fin août et début octobre, l’établissement du Nord est resté fermé, conséquence d’un mouvement social dénonçant des conditions d’enseignement «indignes». Deux mois après la reprise des cours, «Libération» s’est rendu sur place.",
+  "date": "2026-12-16T06:11:00+00:00",
+  "place": "Mayotte",
+  "place_cat": "territoire",
+  "matched_in": "titre",
+  "lat": -12.823048,
+  "lon": 45.1520755,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/mayotte-la-croissance-demographique-portee-par-les-naissances-les-departs-plus-nombreux-que-les-arrivees-detrangers-20261215_EPF6H7VQGFBXJE33VMWFRDKYSU/",
+  "id": "52996d3ed4f9",
+  "title": "Mayotte : la croissance démographique portée par les naissances, les départs plus nombreux que les arrivées d’étrangers",
+  "subtitle": "L’Insee a présenté ce mardi les résultats de sa vaste campagne de recensement, sur fond de critiques récurrentes sur les chiffres exacts des habitants sur l’archipel.",
+  "date": "2026-12-15T12:05:46+00:00",
+  "place": "Mayotte",
+  "place_cat": "territoire",
+  "matched_in": "titre",
+  "lat": -12.823048,
+  "lon": 45.1520755,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/",
+  "id": "29a9a48583f0",
+  "title": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
+  "subtitle": "La candidate d’extrême droite a bouclé dimanche 13 décembre son déplacement dans l’océan Indien par un petit meeting. Comme la veille, son discours a surtout consisté à s’attaquer aux étrangers.",
+  "date": "2026-12-13T18:54:32+00:00",
+  "place": "Mayotte",
+  "place_cat": "territoire",
+  "matched_in": "titre",
+  "lat": -12.823048,
+  "lon": 45.1520755,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/economie/medias/pas-de-frequence-pour-la-haine-plusieurs-milliers-de-manifestants-en-france-contre-cnews-20261213_O6MMSXZHWVARFDI6HOAZRCMRPU/",
+  "id": "7a15747d6380",
+  "title": "«Pas de fréquence pour la haine» : plusieurs milliers de manifestants en France contre CNews",
+  "subtitle": "Entre 3 000 et 4 000 personnes ont défilé samedi à Paris contre la chaîne de Vincent Bolloré, accusée de relayer les discours xénophobes et racistes.",
+  "date": "2026-12-13T09:55:25+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "chapô",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/police-justice/on-en-a-marre-de-noel-une-directrice-decole-menacee-de-mort-a-rivesaltes-pour-une-chanson-humoristique-20261211_LNRYOIDN35AH5MSE2ECBZQ3Z6I/",
+  "id": "6cfb30158d25",
+  "title": "«On en a marre de Noël» : une directrice d’école menacée de mort à Rivesaltes pour une chanson humoristique",
+  "subtitle": "L’Académie de Montpellier a porté plainte ce vendredi 11 décembre, après que la cheffe d’un établissement de la commune des Pyrénées-Orientales a reçu insultes et menaces. Le maire RN lui avait demandé de justifier son choix musical pour le spectacle de fin d’année.",
+  "date": "2026-12-11T21:06:06+00:00",
+  "place": "Pyrénées-Orientales",
+  "place_cat": "departement",
+  "matched_in": "chapô",
+  "lat": 42.625894,
+  "lon": 2.506509,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/environnement/agriculture/en-ardeche-la-confederation-paysanne-victime-des-ponctions-du-departement-lr-on-ne-peut-pas-faire-de-chantage-aux-indemnites-20261211_TLPDBF7NQBBPHL5FJITULWKRHI/",
+  "id": "008202ec4fe1",
+  "title": "En Ardèche, la chambre d’agriculture gagnée par la Confédération paysanne victime des ponctions du département LR : «On ne peut pas faire de chantage aux indemnités»",
+  "subtitle": "Le conseil départemental a réduit de 40 % ses subventions à la chambre d’agriculture en l’espace de deux ans. Une décision du président LR vue comme «un déni de démocratie», après la victoire du syndicat paysan engagé à gauche.",
+  "date": "2026-12-11T19:30:00+00:00",
+  "place": "Ardèche",
+  "place_cat": "departement",
+  "matched_in": "titre",
+  "lat": 44.815194,
+  "lon": 4.3986525,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/societe/police-justice/personne-na-fait-quoi-que-ce-soit-de-mal-a-son-proces-vincent-bollore-nie-lensemble-des-faits-20261210_UFDQWHUB4FGQHAX6X5QH67ZCKI/",
   "id": "b57999b39b0c",
   "title": "A son procès pour corruption au Togo, Vincent Bolloré nie l’ensemble des faits : «Je n’aurais jamais pensé en arriver là»",
@@ -8,6 +112,97 @@
   "place": "Paris",
   "place_cat": "ville",
   "matched_in": "chapô",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/sciences/a-marseille-avec-les-chasseurs-de-neutrinos-ces-particules-fantomes-si-precieuses-pour-comprendre-les-mysteres-de-lunivers-20261210_DGHORUXL6NHNVC7MOE6GIT6I44/",
+  "id": "656fba1b1748",
+  "title": "A Marseille, avec les chasseurs de «neutrinos», ces particules fantômes si précieuses pour comprendre les mystères de l’univers",
+  "subtitle": "Du cube de glace de Francis Halzen, qui reçoit son Nobel ce jeudi 10 décembre, aux projets pharaoniques au Japon ou en Méditerranée, l’étude de ces éléments, abondants mais insaisissables, éclaire les énigmes de la physique.",
+  "date": "2026-12-10T04:45:00+00:00",
+  "place": "Marseille",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.2963986,
+  "lon": 5.3777888,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/police-justice/vincent-bollore-se-fait-gifler-a-son-arrivee-au-tribunal-de-paris-juste-pour-son-proces-20261207_HINZNYJMTRFODJWE2BNUVMHFCQ/",
+  "id": "4610703fcde3",
+  "title": "Vincent Bolloré se fait gifler à son arrivée au tribunal de Paris pour son procès : «Vous avez volé Michel Rocard»",
+  "subtitle": "Le milliardaire d’extrême droite a été pris à partie ce lundi. L’assaillant, qui a été aussitôt placé en garde à vue, semble dénoncer des interventions de Bolloré en Afrique au détriment de l’ex-Premier ministre socialiste.",
+  "date": "2026-12-07T14:16:58+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/forums/fete-des-lumieres-a-lyon-romain-tamayo-et-emma-clerc-gagnoux-pour-le-festif-inclusif-20261204_FPWUKTGGCVFU5B5BSUUPUPHMNQ/",
+  "id": "df862b923fc8",
+  "title": "Fête des lumières à Lyon : Romain Tamayo et Emma Clerc Gagnoux, pour le festif inclusif",
+  "subtitle": "Pour cette édition, qui se tient du 5 au 8 décembre, le tandem chargé de l’accessibilité du festival lyonnais a mis en place des dispositifs permettant aux malentendants, malvoyants et neuro-atypiques de découvrir et ressentir les œuvres.",
+  "date": "2026-12-04T20:59:00+00:00",
+  "place": "Lyon",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 45.7578137,
+  "lon": 4.8320114,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/politique/bardella-nest-pas-le-bienvenu-ici-le-president-du-rn-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele-20261204_344B5EHZEVHYVC2K7GGPFP5QAI/",
+  "id": "f73e5fb6faee",
+  "title": "Chahuté en Guadeloupe, Jordan Bardella dénonce un «guet-apens» et des «manquements» de l’Etat",
+  "subtitle": "Le dirigeant d’extrême droite devait être interviewé jeudi lors du JT de Guadeloupe la Première. Des gendarmes, arrivés tardivement selon lui, ont dû faire usage de gaz lacrymogènes pour disperser des militants.",
+  "date": "2026-12-04T19:41:18+00:00",
+  "place": "Guadeloupe",
+  "place_cat": "territoire",
+  "matched_in": "titre",
+  "lat": 16.2528827,
+  "lon": -61.5686855,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/environnement/maisons-fissurees-cest-un-drame-silencieux-et-sournois-qui-passe-sous-les-radars-des-politiques-publiques-20261203_MFHW54HMLZB5NKIQLMHYYVKWZU/",
+  "id": "039435767bd2",
+  "title": "Maisons fissurées : «C’est un drame silencieux et sournois qui passe sous les radars des politiques publiques»",
+  "subtitle": "Le député de Haute-Garonne Jean-François Portarrieu veut accélérer la prévention du retrait-gonflement des argiles, qui s’aggrave sous l’effet du changement climatique, ainsi que le dédommagement des sinistrés en créant un nouveau fonds d’indemnisation.",
+  "date": "2026-12-03T08:50:00+00:00",
+  "place": "Haute-Garonne",
+  "place_cat": "departement",
+  "matched_in": "chapô",
+  "lat": 43.3054546,
+  "lon": 0.9716792,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/police-justice/seine-et-marne-la-piste-criminelle-privilegiee-apres-un-incendie-a-lhopital-de-fontainebleau-20261202_BX6LBOOYSJBJ5PZ5QYTEYPGM3I/",
+  "id": "ff26516ab790",
+  "title": "Seine-et-Marne : la piste criminelle privilégiée après un incendie à l’hôpital de Fontainebleau",
+  "subtitle": "Le feu, qui s’est déclaré lundi soir dans le service de pédiatrie du centre hospitalier, n’a pas fait de victimes. Les enquêteurs étudient la piste d’un acte volontaire.",
+  "date": "2026-12-02T10:52:44+00:00",
+  "place": "Seine-et-Marne",
+  "place_cat": "departement",
+  "matched_in": "titre",
+  "lat": 48.6190207,
+  "lon": 3.0418158,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/checknews/quest-ce-que-le-musee-national-du-patriarcat-cible-de-la-droite-et-lextreme-droite-depuis-son-ouverture-a-paris-20261202_VDUYV2QJOJE3BFBRTLJI6KHHXU/",
+  "id": "4a21446de57e",
+  "title": "Qu’est-ce que le musée national du Patriarcat, cible de la droite et l’extrême droite depuis son ouverture à Paris ?",
+  "subtitle": "A peine l’exposition installée dans la capitale, les attaques à son encontre se sont multipliées en ligne. La présence d’un hijab et une subvention accordée par la mairie concentrent les critiques.",
+  "date": "2026-12-02T10:18:42+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "titre",
   "lat": 48.8534951,
   "lon": 2.3483915,
   "premium": true
@@ -26,6 +221,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/societe/police-justice/une-medaille-pour-francois-gibault-quand-lentre-soi-lemporte-sur-la-decence-au-barreau-de-paris-20261201_4MFQUAE7UFEZBGNFPOY7EEIMNU/",
+  "id": "30a06f74d1b7",
+  "title": "Une médaille pour François Gibault : quand l’entre-soi l’emporte sur la décence au barreau de Paris",
+  "subtitle": "Visé par des accusations de pédocriminalité dans l’affaire des «hommes de la rue du Bac», l’avocat de 94 ans a été célébré le 2 novembre pour son ancienneté par l’Ordre des avocats de Paris. Mais pour plus de 160 avocats, le temps des honneurs publics ne doit pas percuter celui d",
+  "date": "2026-12-01T11:27:21+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/politique/rock-antiwokisme-le-concert-nazi-organise-pres-de-lyon-empeche-par-les-autorites-20261129_VWXSGJ32AFG5HISYA5WS2ORCVI/",
   "id": "73df0a8fb542",
   "title": "«Rock antiwokisme» : le concert nazi organisé près de Lyon empêché par les autorités",
@@ -39,6 +247,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/lifestyle/design/a-paris-sortie-de-route-programmee-pour-les-panneaux-directionnels-20261125_ZVRBJOXTSVGJHCEH7U7GQ7CVEE/",
+  "id": "e64041e4581b",
+  "title": "A Paris, sortie de route programmée pour les panneaux directionnels",
+  "subtitle": "Installée dans les années 1970, la signalétique pour guider les automobilistes dans la capitale va progressivement disparaître, selon la volonté de la mairie. L’objectif : désencombrer (et embellir) l’espace public au profit des piétons.",
+  "date": "2026-11-25T06:55:49+00:00",
+  "place": "Paris",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 48.8534951,
+  "lon": 2.3483915,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/societe/police-justice/narcobanditisme-une-guerre-de-territoire-meurtriere-jugee-a-lyon-sans-le-principal-accuse-detenu-en-colombie-20261123_JH2Y3MI65VETPOA3ZNUB5IPYMM/",
   "id": "68e331006b92",
   "title": "Narcobanditisme : une guerre de territoire meurtrière jugée à Lyon, sans le principal accusé détenu en Colombie",
@@ -49,6 +270,19 @@
   "matched_in": "titre",
   "lat": 45.7578137,
   "lon": 4.8320114,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/logement/effondrements-de-la-rue-daubagne-a-marseille-on-observe-une-regularite-des-strategies-du-capitalisme-urbain-et-des-rentiers-20261122_N35IVIGBWBD7RACVZCZICESMBM/",
+  "id": "1ce0da1cc143",
+  "title": "Effondrements de la rue d’Aubagne à Marseille : «On observe une régularité des stratégies du capitalisme urbain et des rentiers»",
+  "subtitle": "Le sociologue Kevin Bhema-Vacher, qui doit témoigner ce lundi 23 novembre au procès en appel de la catastrophe dans le quartier de Noailles, analyse dans un livre les mobilisations victorieuses qui ont suivi le drame.",
+  "date": "2026-11-22T17:38:00+00:00",
+  "place": "Marseille",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.2963986,
+  "lon": 5.3777888,
   "premium": true
  },
  {
@@ -117,6 +351,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/societe/police-justice/bretagne-le-parquet-de-saint-brieuc-ouvre-une-enquete-pour-assassinat-apres-la-decouverte-dun-corps-pendu-et-dossements-20261116_5IPAI4UT55GPPNI35QYH23BP4E/",
+  "id": "c8cf40017374",
+  "title": "Bretagne : le parquet de Saint-Brieuc ouvre une enquête pour assassinat après la découverte d’un corps pendu et d’ossements",
+  "subtitle": "Les premières pistes évoquent une querelle de voisinage.",
+  "date": "2026-11-16T18:00:19+00:00",
+  "place": "Saint-Brieuc",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 48.5141134,
+  "lon": -2.7603283,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/societe/police-justice/guadeloupe-des-tirs-font-un-mort-et-plusieurs-blesses-lors-dune-soiree-20261115_INCPTYTDFFHIXNUTKN3N2JYUGQ/",
   "id": "3a4753545ba9",
   "title": "Guadeloupe : des tirs font un mort et plusieurs blessés lors d’une soirée",
@@ -140,6 +387,19 @@
   "matched_in": "chapô",
   "lat": 48.8534951,
   "lon": 2.3483915,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/police-justice/altercation-avec-des-policiers-le-depute-insoumis-sebastien-delogu-juge-pour-outrage-20261113_C6C2DKL46FD7NC2SBQ5RZNDV4U/",
+  "id": "487b0b6259f3",
+  "title": "Altercation avec des policiers : le député insoumis Sébastien Delogu jugé pour outrage",
+  "subtitle": "Le parlementaire sera au tribunal ce vendredi à Marseille. Les faits ont eu lieu en août dernier, alors que des policiers tentaient de pénétrer dans l’immeuble où loge l’élu, à la poursuite d’un voleur de montres.",
+  "date": "2026-11-13T07:46:35+00:00",
+  "place": "Marseille",
+  "place_cat": "ville",
+  "matched_in": "chapô",
+  "lat": 43.2963986,
+  "lon": 5.3777888,
   "premium": true
  },
  {
@@ -192,6 +452,32 @@
   "matched_in": "titre",
   "lat": -21.3019905,
   "lon": 165.4880773,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/sets-festifs-poulpes-bleutes-ag-et-occupation-de-la-bourse-du-travail-a-lyon-le-secteur-culturel-mobilise-20261105_OM4LPNPW5NEZHC6OOZ23SHEMA4/",
+  "id": "e393b90423cb",
+  "title": "Sets festifs, poulpe bleuté, AG et occupation de la Bourse du travail : à Lyon, le secteur culturel mobilisé",
+  "subtitle": "Répondant à l’appel national de l’orchestre du Nouveau Monde à venir accompagner le mouvement social en musique, les étudiants et les travailleurs de la culture étaient présents en nombre dans le cortège lyonnais.",
+  "date": "2026-11-05T17:24:50+00:00",
+  "place": "Lyon",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 45.7578137,
+  "lon": 4.8320114,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/police-justice/au-proces-de-lassassinat-du-frere-damine-kessaci-jai-toujours-eu-ma-bouche-fermee-mais-aujourdhui-je-vais-louvrir-20261105_FOFNDGVQ3NFVJEYUUGKU7GLQCY/",
+  "id": "7c83ca6c325f",
+  "title": "Au procès de l’assassinat du frère d’Amine Kessaci : «J’ai toujours eu ma bouche fermée mais aujourd’hui je vais l’ouvrir»",
+  "subtitle": "Appelés successivement à s’expliquer sur les faits mercredi devant la cour d’assises d’Aix-en-Provence, Amine Oualane et Ahmed Zakaria Bensaci se sont mutuellement accusés d’être les auteurs du triple narchomicide survenu la nuit du 28 au 29 décembre 2020. Le tout dans une ambian",
+  "date": "2026-11-05T06:29:09+00:00",
+  "place": "Aix-en-Provence",
+  "place_cat": "ville",
+  "matched_in": "chapô",
+  "lat": 43.5298424,
+  "lon": 5.4474738,
   "premium": true
  },
  {
@@ -374,6 +660,19 @@
   "matched_in": "titre",
   "lat": 42.188098,
   "lon": 9.0683139,
+  "premium": true
+ },
+ {
+  "url": "https://www.liberation.fr/societe/le-17-octobre-on-navait-pas-du-tout-anticipe-ce-qui-sest-passe-en-visite-express-a-marseille-emmanuel-macron-en-operation-apaisement-20261026_LJWBCVKXOFFEZAXEQ3QCTLZO7E/",
+  "id": "31b2f8366c4b",
+  "title": "«Le 17 octobre, on n’avait pas du tout anticipé ce qui s’est passé» : en visite express à Marseille, Emmanuel Macron en opération apaisement",
+  "subtitle": "Le président de la République, accompagné de plusieurs ministres, a rencontré lundi 26 octobre le maire, Benoît Payan, et des représentants des commerçants du centre-ville, durement touchés par les pillages. Le chef de l’Etat leur a promis de maintenir «le calme» alors que de nou",
+  "date": "2026-10-26T19:11:58+00:00",
+  "place": "Marseille",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.2963986,
+  "lon": 5.3777888,
   "premium": true
  },
  {
