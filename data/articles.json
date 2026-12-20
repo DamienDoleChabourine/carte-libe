@@ -882,31 +882,5 @@
   "lat": 45.7578137,
   "lon": 4.8320114,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/jai-juste-ramasse-des-chaussures-par-terre-au-tribunal-de-nice-les-profils-varies-des-pilleurs-du-17-octobre-20261019_EW46CVRI2BCQXBSIMGOZQKBTF4/",
-  "id": "aa772ffdcb02",
-  "title": "«J’ai juste ramassé des chaussures par terre» : au tribunal de Nice, les profils variés des pilleurs du 17 octobre",
-  "subtitle": "Le tribunal correctionnel a enchaîné seize comparutions immédiates, ce lundi, en lien avec les incidents qui se sont déroulés en marge de la manifestation de samedi.",
-  "date": "2026-10-19T18:18:34+00:00",
-  "place": "Nice",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.7009358,
-  "lon": 7.2683912,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/checknews/mobilisation-du-17-octobre-non-les-commerces-detenus-par-des-juifs-nont-pas-ete-cibles-a-marseille-20261019_YF7GPASSENBOJNJ4VLPC4HM6GE/",
-  "id": "508b973c3100",
-  "title": "Mobilisation du 17 octobre : non, «les commerces détenus par des juifs» n’ont pas été ciblés à Marseille",
-  "subtitle": "La rumeur d’un ciblage des magasins dont les gérants sont de confession juive a été lancée à l’antenne de CNews et relayée à l’international. Elle est démentie par tous les responsables religieux locaux joints par «CheckNews».",
-  "date": "2026-10-19T15:49:30+00:00",
-  "place": "Marseille",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.2963986,
-  "lon": 5.3777888,
-  "premium": true
  }
 ]
