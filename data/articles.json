@@ -856,31 +856,5 @@
   "lat": 43.2963986,
   "lon": 5.3777888,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/slogans-racistes-et-croix-celtique-a-lyon-une-centaine-de-militants-dextreme-droite-defilent-sans-intervention-de-la-police-20261020_LQHPBVBRKZDVXINPMEABIEEY44/",
-  "id": "c5a825efbfd2",
-  "title": "Slogans racistes et croix celtique : à Lyon, une centaine de militants d’extrême droite défilent sans intervention de la police",
-  "subtitle": "Une centaine de néonazis et de hooligans ont défilé le soir du lundi 19 octobre à Lyon en plein couvre-feu, bravant la ville aux cris de slogans racistes et néofascistes. Une démonstration de force de la mouvance sous l’œil passif des forces de l’ordre.",
-  "date": "2026-10-20T13:50:30+00:00",
-  "place": "Lyon",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7578137,
-  "lon": 4.8320114,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/sac-rempli-de-produits-vuitton-vetements-de-sport-cagoule-a-monoprix-a-lyon-le-ballet-des-comparutions-immediates-du-17-octobre-a-commence-20261020_ANSIUENNZBDPFFWAS2L4YFFY5Y/",
-  "id": "b9c7d8f5872f",
-  "title": "Sac rempli de produits Vuitton, vêtements de sport, cagoule à Monoprix… A Lyon, le ballet des comparutions immédiates du 17 octobre a commencé",
-  "subtitle": "En marge de la manifestation contre la vie chère, samedi, de nombreux commerces ont été pillés dans la troisième ville de France. Lundi 19 octobre, sept personnes répondaient de leurs actes, majoritairement pour vols et recels.",
-  "date": "2026-10-20T06:44:04+00:00",
-  "place": "Lyon",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7578137,
-  "lon": 4.8320114,
-  "premium": true
  }
 ]
