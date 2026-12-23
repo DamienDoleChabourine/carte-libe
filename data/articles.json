@@ -804,18 +804,5 @@
   "lat": 48.7620374,
   "lon": 1.8871376,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/24-octobre-la-prefecture-prend-un-arrete-interdisant-les-manifestations-dans-toutes-les-bouches-du-rhone-20261022_6G5I25FQ4BBERMLWLQ3C6GB5BA/",
-  "id": "6099df36f847",
-  "title": "24 octobre : la préfecture prend un arrêté interdisant les manifestations dans toutes les Bouches-du-Rhône",
-  "subtitle": "Le préfet du département Jacques Witkowski a annoncé ce jeudi l’interdiction de toutes les manifestations sur le territoire «pour des raisons évidentes de sécurité et de disponibilité des forces de sécurité intérieure». Des mesures similaires ont été prises dans de nombreuses vil",
-  "date": "2026-10-22T17:36:43+00:00",
-  "place": "Bouches-du-Rhône",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 43.5424182,
-  "lon": 5.0343236,
-  "premium": true
  }
 ]
