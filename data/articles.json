@@ -817,18 +817,5 @@
   "lat": 43.5424182,
   "lon": 5.0343236,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/environnement/climat/tempete-austen-le-village-de-la-route-du-rhum-ferme-vendredi-matin-a-saint-malo-20261022_256CJSV5D5G3LOAXDVMX52YIUQ/",
-  "id": "f4cf1c2daaf3",
-  "title": "Tempête Austen : le village de la Route du Rhum fermé vendredi matin à Saint-Malo, les transports très perturbés sur la côte ouest",
-  "subtitle": "Météo-France prévoit une vigilance orange aux vents violents pour dix départements, dont l’Ille-et-Vilaine, où se situe Saint-Malo, ville de départ de la transatlantique en solitaire.",
-  "date": "2026-10-22T08:34:59+00:00",
-  "place": "Saint-Malo",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 48.649518,
-  "lon": -2.0260409,
-  "premium": true
  }
 ]
