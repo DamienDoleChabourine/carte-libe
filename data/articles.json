@@ -611,6 +611,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/societe/police-justice/la-mere-dune-eleve-de-maternelle-agresse-la-directrice-et-une-institutrice-dune-ecole-de-nice-20261102_RP4TZU7PUZFTNL6UVTPURNO4II/",
+  "id": "a3b7405bf82e",
+  "title": "«Les faits me paraissent invraisemblables» : à Nice, une mère d’élève agresse une enseignante et la directrice d’une école maternelle",
+  "subtitle": "Elle a été interpellée et placée en garde à vue lundi 2 novembre, a annoncé le parquet de la ville. Le maire, Eric Ciotti, a dénoncé une agression «d’une violence inouïe et particulièrement grave». Une enquête a été ouverte pour tentative de meurtre d’une personne chargée d’une m",
+  "date": "2026-11-02T19:17:56+00:00",
+  "place": "Nice",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.7009358,
+  "lon": 7.2683912,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/culture/marseille-vise-par-plusieurs-enquetes-le-president-du-mucem-a-repris-ses-fonctions-apres-quatre-mois-de-suspension-20261102_CMALGAFOENEZNDWERKQWUZ2OUI/",
   "id": "82d4c7c699d9",
   "title": "Marseille : retour du président du Mucem après quatre mois de suspension, les salariés du musée se mettent en grêve",
@@ -816,19 +829,6 @@
   "matched_in": "titre",
   "lat": 45.7578137,
   "lon": 4.8320114,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/comment-on-peut-sen-prendre-a-une-communaute-comme-ca-dans-les-yvelines-leffroi-apres-un-attentat-raciste-20261023_D4CR2WF5QNDOBCP2HKGBAY4GWE/",
-  "id": "9666bb8ab13f",
-  "title": "«Comment on peut s’en prendre à une communauté comme ça ?» Dans les Yvelines, l’effroi après un attentat raciste",
-  "subtitle": "Un homme de 39 ans a fait feu, dans la matinée du vendredi 23 octobre, entre Trappes et La Verrière, faisant un mort et plusieurs blessés. Le Parquet national antiterroriste a ouvert une enquête, et Emmanuel Macron, sur place, a dénoncé un «tournant».",
-  "date": "2026-10-23T18:26:26+00:00",
-  "place": "Yvelines",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 48.7620374,
-  "lon": 1.8871376,
   "premium": true
  }
 ]
