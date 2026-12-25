@@ -804,31 +804,5 @@
   "lat": 43.2963986,
   "lon": 5.3777888,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/en-direct-attaque-dans-les-yvelines-un-club-mma-francilien-rend-hommage-a-pengo-le-jeune-homme-de-26-ans-tue-a-trappes-20261024_QFOWDJ375JGU5CQVNCE3TCO2OM/",
-  "id": "5d01e153a272",
-  "title": "Attentat raciste dans les Yvelines : le livre de Hitler «Mein Kampf» retrouvé au domicile du tireur",
-  "subtitle": "Vendredi, aux abords du square Louis-Pergaud, Kévin T. a abattu un jeune homme de 26 ans, le criblant de balles, et blessé cinq personnes. Ce samedi, plusieurs personnes se sont réunies autour de sa famille pour la soutenir tandis que l’enquête progresse.",
-  "date": "2026-10-24T19:25:33+00:00",
-  "place": "Yvelines",
-  "place_cat": "departement",
-  "matched_in": "titre",
-  "lat": 48.7620374,
-  "lon": 1.8871376,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/a-lyon-on-veut-juste-manifester-pas-se-faire-defoncer-la-gueule-20261024_4FYRQ6WO25CQXHBMGN6GEB5HMY/",
-  "id": "5f5eb048270a",
-  "title": "A Lyon, «on veut juste manifester, pas se faire défoncer la gueule»",
-  "subtitle": "Dans la préfecture du Rhône, la mobilisation a encore pris une tournure chaotique ce samedi 24 octobre, alors que différents cortèges se sont élancés dans le périmètre interdit par les autorités. Les forces de l’ordre ont réprimé avec force gaz lacrymogènes.",
-  "date": "2026-10-24T19:13:50+00:00",
-  "place": "Lyon",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7578137,
-  "lon": 4.8320114,
-  "premium": true
  }
 ]
