@@ -752,31 +752,5 @@
   "lat": 43.2963986,
   "lon": 5.3777888,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/je-me-suis-reconnu-en-lui-et-ca-meffraie-a-aubervilliers-une-marche-blanche-pour-pengo-bossio-wangi-victime-dun-assassinat-raciste-20261025_NHNVDNSARNHFZM3HAI3F6WHTOE/",
-  "id": "c7ac7ea77cc9",
-  "title": "«Je me suis reconnu en lui et ça m’effraie» : à Aubervilliers, une marche blanche pour Pengo Bossio Wangi, victime d’un attentat raciste",
-  "subtitle": "L’homme de 26 ans tué à Trappes (Yvelines) vendredi dans une attaque au mobile raciste pratiquait les arts martiaux mixtes (MMA) dans la ville de Seine-Saint-Denis. Plusieurs centaines de personnes se sont réunies entre hommage et colère.",
-  "date": "2026-10-25T19:52:12+00:00",
-  "place": "Aubervilliers",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 48.9146078,
-  "lon": 2.3821895,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/paris-nantes-bordeaux-marseille-apres-lattentat-raciste-dans-les-yvelines-des-rassemblements-lundi-dans-plusieurs-villes-20261025_VVQ2K77C7RBZXCFCQSPHVJPIVQ/",
-  "id": "c60a1a91130d",
-  "title": "Paris, Nantes, Bordeaux, Marseille… Après l’attentat raciste dans les Yvelines, des rassemblements lundi dans plusieurs villes",
-  "subtitle": "Les Parisiens sont notamment appelés à converger vers la place Stalingrad lundi 26 octobre à 19 heures. Un homme de 26 ans est mort et cinq autres blessées lors de l’attaque raciste vendredi à Trappes et à La Verrière. Le suspect a été diagnostiqué schizophrène.",
-  "date": "2026-10-25T19:23:39+00:00",
-  "place": "Marseille",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.2963986,
-  "lon": 5.3777888,
-  "premium": true
  }
 ]
