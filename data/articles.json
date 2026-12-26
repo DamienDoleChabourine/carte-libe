@@ -778,18 +778,5 @@
   "lat": 43.2963986,
   "lon": 5.3777888,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/environnement/climat/marathon-de-lille-un-marronnier-seffondre-sur-le-parcours-un-coureur-blesse-20261025_5RVF7EMB4ND7JNB32XTHUVERVQ/",
-  "id": "b041252047bf",
-  "title": "Marathon de Lille : un marronnier s’effondre sur le parcours, un coureur légèrement blessé",
-  "subtitle": "L’accident est arrivé aux alentours de 11 h 30 ce dimanche au 5e kilomètre. Selon Ici Nord, un coureur a été hospitalisé, et deux autres, touchés, ont pu continuer l’épreuve.",
-  "date": "2026-10-25T15:44:45+00:00",
-  "place": "Lille",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 50.6365654,
-  "lon": 3.0635282,
-  "premium": true
  }
 ]
