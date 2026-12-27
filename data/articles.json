@@ -13,6 +13,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/economie/transports/la-circulation-du-rer-b-perturbee-depuis-samedi-en-raison-dun-incendie-dans-lessonne-20261221_ONYQEKOIHRHCBHV6KGODIG6VYE/",
+  "id": "458b674673eb",
+  "title": "La circulation du RER B perturbée depuis samedi en raison d’un incendie dans l’Essonne",
+  "subtitle": "Le trafic reste interrompu entre Antony et Orsay-Ville, tandis qu’un train sur deux circule «sur le tronçon central» et trois sur quatre dans la partie nord de la ligne.",
+  "date": "2026-12-21T09:56:02+00:00",
+  "place": "Essonne",
+  "place_cat": "departement",
+  "matched_in": "titre",
+  "lat": 48.5303402,
+  "lon": 2.2392918,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
   "id": "e7c5d3147f82",
   "title": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
