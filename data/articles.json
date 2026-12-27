@@ -752,18 +752,5 @@
   "lat": 42.188098,
   "lon": 9.0683139,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/le-17-octobre-on-navait-pas-du-tout-anticipe-ce-qui-sest-passe-en-visite-express-a-marseille-emmanuel-macron-en-operation-apaisement-20261026_LJWBCVKXOFFEZAXEQ3QCTLZO7E/",
-  "id": "31b2f8366c4b",
-  "title": "«Le 17 octobre, on n’avait pas du tout anticipé ce qui s’est passé» : en visite express à Marseille, Emmanuel Macron en opération apaisement",
-  "subtitle": "Le président de la République, accompagné de plusieurs ministres, a rencontré lundi 26 octobre le maire, Benoît Payan, et des représentants des commerçants du centre-ville, durement touchés par les pillages. Le chef de l’Etat leur a promis de maintenir «le calme» alors que de nou",
-  "date": "2026-10-26T19:11:58+00:00",
-  "place": "Marseille",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.2963986,
-  "lon": 5.3777888,
-  "premium": true
  }
 ]
