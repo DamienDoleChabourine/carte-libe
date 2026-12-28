@@ -26,6 +26,19 @@
   "premium": true
  },
  {
+  "url": "https://www.liberation.fr/societe/mes-meubles-ont-bouge-un-seisme-de-magnitude-4-ressenti-pres-de-pau-20261219_GKWLRMRLWJAMJBWODNQEXDHUJA/",
+  "id": "ae4ea3e36afe",
+  "title": "«Mes meubles ont bougé» : un séisme de magnitude 4 ressenti près de Pau",
+  "subtitle": "La secousse a été enregistrée à 23 h 56 et localisée à une profondeur de 4 kilomètres sur la commune d’Artix, voisine de Lacq, à une vingtaine kilomètres de Pau.",
+  "date": "2026-12-19T08:02:27+00:00",
+  "place": "Pau",
+  "place_cat": "ville",
+  "matched_in": "titre",
+  "lat": 43.2957547,
+  "lon": -0.3685668,
+  "premium": true
+ },
+ {
   "url": "https://www.liberation.fr/politique/stage-de-hamza-la-douane-dans-les-cuisines-presidentielles-lelysee-calme-le-jeu-20261218_G36V5Q7MOFAWRCGTTJSVY2G3HE/",
   "id": "e7c5d3147f82",
   "title": "Stage de Hamza «la Douane» dans les cuisines présidentielles : l’Elysée confirme la rencontre avec Macron et calme le jeu",
@@ -712,32 +725,6 @@
   "matched_in": "titre",
   "lat": 48.7760957,
   "lon": 1.9988356,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/attentat-raciste-de-trappes-a-lassemblee-la-gauche-scandalisee-apres-les-sorties-du-rn-et-du-gouvernement-20261027_R2F5WSEPDFGIRF3T3UETAXLGMU/",
-  "id": "5ffc32ce282c",
-  "title": "Attentat raciste de Trappes : à l’Assemblée, la gauche scandalisée après les sorties du RN et du gouvernement",
-  "subtitle": "Ce mardi 27 octobre, la séance de questions au gouvernement a été marquée par l’affrontement entre le gouvernement et la gauche sur le drame survenu vendredi dans les Yvelines. Présent en tribunes, le maire de la ville Ali Rabeh a déploré la réponse de l’exécutif.",
-  "date": "2026-10-27T18:44:08+00:00",
-  "place": "Trappes",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 48.7760957,
-  "lon": 1.9988356,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/lyon-un-an-de-prison-ferme-pour-lambulancier-qui-avait-tue-deux-adolescents-a-trottinette-en-2022-20261027_GZJFB6ZW55GKNLOMPKR6JBJA7Q/",
-  "id": "19f501d2f336",
-  "title": "Lyon : un an de prison ferme pour l’ambulancier qui avait tué deux adolescents à trottinette en 2022",
-  "subtitle": "Le tribunal correctionnel de Lyon a reconnu ce mardi 27 octobre le conducteur de l’ambulance à coupable d’homicide involontaire. Outre les cinq ans de prison dont un ferme, son permis est annulé et il est interdit à vie d’exercer son métier.",
-  "date": "2026-10-27T16:49:03+00:00",
-  "place": "Lyon",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7578137,
-  "lon": 4.8320114,
   "premium": true
  }
 ]
