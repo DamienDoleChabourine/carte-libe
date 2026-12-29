@@ -687,31 +687,5 @@
   "lat": 43.7009358,
   "lon": 7.2683912,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/societe/police-justice/eric-olhats-ancien-mentor-dantoine-griezmann-vise-par-une-nouvelle-enquete-pour-viols-et-agressions-sexuelles-20261028_ISPSFBT7LREA5CSKWGI6DVX3GE/",
-  "id": "71e7e0f760f7",
-  "title": "Eric Olhats, ancien mentor d’Antoine Griezmann, visé par une nouvelle enquête pour viols et agressions sexuelles",
-  "subtitle": "Déjà condamné à six ans de prison ferme pour agressions sexuelles sur mineurs, l’ancien recruteur du club de foot espagnol de la Real Sociedad est à nouveau dans le viseur de la justice, a annoncé le parquet de Bayonne mercredi 28 octobre.",
-  "date": "2026-10-28T16:12:50+00:00",
-  "place": "Bayonne",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 43.4945144,
-  "lon": -1.4736657,
-  "premium": true
- },
- {
-  "url": "https://www.liberation.fr/idees-et-debats/opinions/etre-correspondant-au-proche-orient-cest-raconter-toute-lhumanite-arrachee-par-arthur-sarradin-prix-albert-londres-du-livre-2026-et-correspondant-regional-de-liberation-base-au-liban-20261028_QX22OCCWPND63E5SZT7W6HPS6E/",
-  "id": "35f2d0264e10",
-  "title": "«Etre correspondant au Proche-Orient, c’est raconter toute l’humanité arrachée» par Arthur Sarradin, prix Albert-Londres du livre 2026 et correspondant régional de «Libération» basé au Liban",
-  "subtitle": "Lauréat du 10e prix Albert-Londres du livre pour son enquête sur la sinistre prison de Sendaya, en Syrie, Arthur Sarradin a reçu son prix, mardi 27 octobre, à Paris. Nous reproduisons ici son discours.",
-  "date": "2026-10-28T15:45:39+00:00",
-  "place": "Paris",
-  "place_cat": "ville",
-  "matched_in": "chapô",
-  "lat": 48.8534951,
-  "lon": 2.3483915,
-  "premium": true
  }
 ]
