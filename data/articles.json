@@ -674,18 +674,5 @@
   "lat": 45.7578137,
   "lon": 4.8320114,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/culture/reouverture-du-mamac-a-nice-le-pari-controverse-deric-ciotti-20261030_BUQ6XWHARVCRXHBIFCEBQY4VYA/",
-  "id": "b07c58c0b076",
-  "title": "Réouverture express du Mamac : à Nice, le pari controversé d’Eric Ciotti",
-  "subtitle": "Le maire de Nice a annoncé la réouverture partielle du musée d’Art moderne et d’art contemporain – fermé depuis janvier 2024 pour travaux – avant la fin de l’année 2026. Derrière ce mini-coup politique se pose la question des conditions d’accueil du public et des œuvres.",
-  "date": "2026-10-30T11:34:23+00:00",
-  "place": "Nice",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 43.7009358,
-  "lon": 7.2683912,
-  "premium": true
  }
 ]
