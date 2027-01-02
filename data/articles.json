@@ -661,18 +661,5 @@
   "lat": 43.2963986,
   "lon": 5.3777888,
   "premium": true
- },
- {
-  "url": "https://www.liberation.fr/politique/ils-ont-agi-en-toute-impunite-a-lyon-des-habitants-sideres-apres-un-rassemblement-dultra-droite-20261101_N7KDEM74HRGFBOE7TQI6SEA7DM/",
-  "id": "a4161b3faedb",
-  "title": "«Ils ont agi en toute impunité» : à Lyon, des habitants sidérés après un rassemblement d’ultra-droite",
-  "subtitle": "Une cinquantaine de militants encagoulés, membres d’un groupuscule néofasciste, se sont rassemblés, vendredi soir, devant la mairie du VIIIe arrondissement. Un choc pour les résidents de ce quartier, qui n’avait jusqu’alors connu aucune action de ce type.",
-  "date": "2026-11-01T12:41:57+00:00",
-  "place": "Lyon",
-  "place_cat": "ville",
-  "matched_in": "titre",
-  "lat": 45.7578137,
-  "lon": 4.8320114,
-  "premium": true
  }
 ]
